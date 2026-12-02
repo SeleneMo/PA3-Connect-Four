@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 """
 UR, PMCGS, and UCT for Connect Four
 
