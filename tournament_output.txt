@@ -1,0 +1,41 @@
+UR vs UR: 45 wins, 0 draws, 55 losses (0 s elapsed)
+UR vs PMCGS (500): 0 wins, 0 draws, 100 losses (2 s elapsed)
+UR vs PMCGS (10000): 0 wins, 0 draws, 100 losses (34 s elapsed)
+UR vs UCT (500): 0 wins, 0 draws, 100 losses (35 s elapsed)
+UR vs UCT (10000): 0 wins, 0 draws, 100 losses (79 s elapsed)
+PMCGS (500) vs UR: 100 wins, 0 draws, 0 losses (80 s elapsed)
+PMCGS (500) vs PMCGS (500): 53 wins, 1 draws, 46 losses (86 s elapsed)
+PMCGS (500) vs PMCGS (10000): 22 wins, 7 draws, 71 losses (147 s elapsed)
+PMCGS (500) vs UCT (500): 21 wins, 4 draws, 75 losses (152 s elapsed)
+PMCGS (500) vs UCT (10000): 3 wins, 2 draws, 95 losses (220 s elapsed)
+PMCGS (10000) vs UR: 100 wins, 0 draws, 0 losses (244 s elapsed)
+PMCGS (10000) vs PMCGS (500): 82 wins, 1 draws, 17 losses (304 s elapsed)
+PMCGS (10000) vs PMCGS (10000): 46 wins, 0 draws, 54 losses (430 s elapsed)
+PMCGS (10000) vs UCT (500): 43 wins, 5 draws, 52 losses (499 s elapsed)
+PMCGS (10000) vs UCT (10000): 0 wins, 2 draws, 98 losses (643 s elapsed)
+UCT (500) vs UR: 100 wins, 0 draws, 0 losses (645 s elapsed)
+UCT (500) vs PMCGS (500): 75 wins, 2 draws, 23 losses (649 s elapsed)
+UCT (500) vs PMCGS (10000): 43 wins, 3 draws, 54 losses (720 s elapsed)
+UCT (500) vs UCT (500): 52 wins, 3 draws, 45 losses (728 s elapsed)
+UCT (500) vs UCT (10000): 6 wins, 2 draws, 92 losses (824 s elapsed)
+UCT (10000) vs UR: 100 wins, 0 draws, 0 losses (865 s elapsed)
+UCT (10000) vs PMCGS (500): 98 wins, 1 draws, 1 losses (936 s elapsed)
+UCT (10000) vs PMCGS (10000): 97 wins, 2 draws, 1 losses (1062 s elapsed)
+UCT (10000) vs UCT (500): 93 wins, 2 draws, 5 losses (1155 s elapsed)
+UCT (10000) vs UCT (10000): 43 wins, 5 draws, 52 losses (1363 s elapsed)
+
+Win percentage of the ROW algorithm against the COLUMN algorithm (100 games per matchup)
+                UR              PMCGS (500)     PMCGS (10000)   UCT (500)       UCT (10000)     
+UR              45%             0%              0%              0%              0%              
+PMCGS (500)     100%            53%             22%             21%             3%              
+PMCGS (10000)   100%            82%             46%             43%             0%              
+UCT (500)       100%            75%             43%             52%             6%              
+UCT (10000)     100%            98%             97%             93%             43%             
+
+Draw percentage
+                UR              PMCGS (500)     PMCGS (10000)   UCT (500)       UCT (10000)     
+UR              0%              0%              0%              0%              0%              
+PMCGS (500)     0%              1%              7%              4%              2%              
+PMCGS (10000)   0%              1%              0%              5%              2%              
+UCT (500)       0%              2%              3%              3%              2%              
+UCT (10000)     0%              1%              2%              2%              5%              

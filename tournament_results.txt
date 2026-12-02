@@ -1,0 +1,15 @@
+Win percentage of the ROW algorithm against the COLUMN algorithm (100 games per matchup)
+                UR              PMCGS (500)     PMCGS (10000)   UCT (500)       UCT (10000)     
+UR              45%             0%              0%              0%              0%              
+PMCGS (500)     100%            53%             22%             21%             3%              
+PMCGS (10000)   100%            82%             46%             43%             0%              
+UCT (500)       100%            75%             43%             52%             6%              
+UCT (10000)     100%            98%             97%             93%             43%             
+
+Draw percentage
+                UR              PMCGS (500)     PMCGS (10000)   UCT (500)       UCT (10000)     
+UR              0%              0%              0%              0%              0%              
+PMCGS (500)     0%              1%              7%              4%              2%              
+PMCGS (10000)   0%              1%              0%              5%              2%              
+UCT (500)       0%              2%              3%              3%              2%              
+UCT (10000)     0%              1%              2%              2%              5%              
